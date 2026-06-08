@@ -1,0 +1,62 @@
+{
+  "GET /api/profile": {
+    "status": 200,
+    "data": {
+      "id": "usr_001",
+      "firstName": "James",
+      "lastName": "Hartley",
+      "fullName": "James Hartley",
+      "email": "james.hartley@example.com",
+      "phone": "+44 7700 900123",
+      "address": {
+        "line1": "14 Maple Street",
+        "line2": "Knutsford",
+        "city": "Cheshire",
+        "postcode": "WA16 8PQ",
+        "country": "United Kingdom"
+      },
+      "avatar": null,
+      "preferences": {
+        "notifications": true,
+        "marketingEmails": false,
+        "twoFactorEnabled": false
+      },
+      "createdAt": "2022-03-15T09:22:00Z",
+      "updatedAt": "2024-11-01T14:05:00Z"
+    }
+  },
+  "PUT /api/profile": {
+    "success": {
+      "status": 200,
+      "data": {
+        "id": "usr_001",
+        "firstName": "James",
+        "lastName": "Hartley",
+        "fullName": "James Hartley",
+        "email": "james.hartley@example.com",
+        "phone": "+44 7700 900123",
+        "address": {
+          "line1": "14 Maple Street",
+          "line2": "Knutsford",
+          "city": "Cheshire",
+          "postcode": "WA16 8PQ",
+          "country": "United Kingdom"
+        },
+        "avatar": null,
+        "updatedAt": "2025-01-14T15:00:00Z"
+      },
+      "message": "Your profile has been updated successfully."
+    },
+    "validationError": {
+      "status": 422,
+      "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Some fields contain invalid values.",
+        "fields": {
+          "email": "Please enter a valid email address.",
+          "phone": "Please enter a valid UK phone number."
+        }
+      }
+    }
+  }
+}

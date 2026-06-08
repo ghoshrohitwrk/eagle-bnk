@@ -1,0 +1,114 @@
+{
+  "GET /api/accounts": {
+    "status": 200,
+    "data": {
+      "accounts": [
+        {
+          "id": "acc_001",
+          "userId": "usr_001",
+          "type": "savings",
+          "label": "Personal Savings",
+          "accountNumber": "****4821",
+          "sortCode": "20-14-53",
+          "availableBalance": 12540.00,
+          "currentBalance": 12540.00,
+          "currency": "GBP",
+          "status": "active",
+          "interestRate": 4.25,
+          "openedAt": "2022-03-15T09:22:00Z"
+        },
+        {
+          "id": "acc_002",
+          "userId": "usr_001",
+          "type": "savings",
+          "label": "Holiday Fund",
+          "accountNumber": "****7103",
+          "sortCode": "20-14-53",
+          "availableBalance": 3278.50,
+          "currentBalance": 3278.50,
+          "currency": "GBP",
+          "status": "active",
+          "interestRate": 4.25,
+          "openedAt": "2023-06-01T11:00:00Z"
+        },
+        {
+          "id": "acc_003",
+          "userId": "usr_001",
+          "type": "credit",
+          "label": "Eagle Credit Card",
+          "accountNumber": "****9245",
+          "sortCode": null,
+          "availableBalance": 4500.00,
+          "currentBalance": -2500.00,
+          "creditLimit": 7000.00,
+          "currency": "GBP",
+          "status": "active",
+          "interestRate": 22.9,
+          "openedAt": "2023-01-10T00:00:00Z"
+        },
+        {
+          "id": "acc_004",
+          "userId": "usr_001",
+          "type": "credit",
+          "label": "Rewards Credit Card",
+          "accountNumber": "****3367",
+          "sortCode": null,
+          "availableBalance": 6000.00,
+          "currentBalance": 0.00,
+          "creditLimit": 6000.00,
+          "currency": "GBP",
+          "status": "frozen",
+          "interestRate": 19.9,
+          "openedAt": "2021-07-22T00:00:00Z"
+        }
+      ],
+      "totalAssets": 15818.50,
+      "totalLiabilities": 2500.00
+    }
+  },
+  "GET /api/accounts/:id": {
+    "acc_001": {
+      "status": 200,
+      "data": {
+        "id": "acc_001",
+        "userId": "usr_001",
+        "type": "savings",
+        "label": "Personal Savings",
+        "accountNumber": "****4821",
+        "sortCode": "20-14-53",
+        "availableBalance": 12540.00,
+        "currentBalance": 12540.00,
+        "currency": "GBP",
+        "status": "active",
+        "interestRate": 4.25,
+        "openedAt": "2022-03-15T09:22:00Z",
+        "recentTransactions": ["txn_091", "txn_092", "txn_093", "txn_094"]
+      }
+    },
+    "acc_002": {
+      "status": 200,
+      "data": {
+        "id": "acc_002",
+        "userId": "usr_001",
+        "type": "savings",
+        "label": "Holiday Fund",
+        "accountNumber": "****7103",
+        "sortCode": "20-14-53",
+        "availableBalance": 3278.50,
+        "currentBalance": 3278.50,
+        "currency": "GBP",
+        "status": "active",
+        "interestRate": 4.25,
+        "openedAt": "2023-06-01T11:00:00Z",
+        "recentTransactions": ["txn_095"]
+      }
+    },
+    "notFound": {
+      "status": 404,
+      "error": {
+        "code": "ACCOUNT_NOT_FOUND",
+        "message": "No account found with the provided ID."
+      }
+    }
+  }
+}

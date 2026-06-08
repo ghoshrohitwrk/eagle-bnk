@@ -1,0 +1,101 @@
+{
+  "GET /api/dashboard": {
+    "status": 200,
+    "data": {
+      "user": {
+        "id": "usr_001",
+        "fullName": "James Hartley",
+        "avatar": null
+      },
+      "summary": {
+        "totalBalance": 24318.50,
+        "currency": "GBP",
+        "monthlyDeposits": 3200.00,
+        "monthlyWithdrawals": 1475.62,
+        "netChange": 1724.38,
+        "changePercent": 7.6
+      },
+      "cards": [
+        {
+          "label": "Current Balance",
+          "value": 24318.50,
+          "currency": "GBP",
+          "trend": "up",
+          "changePercent": 7.6
+        },
+        {
+          "label": "Monthly Deposits",
+          "value": 3200.00,
+          "currency": "GBP",
+          "trend": "up",
+          "changePercent": 3.2
+        },
+        {
+          "label": "Monthly Withdrawals",
+          "value": 1475.62,
+          "currency": "GBP",
+          "trend": "down",
+          "changePercent": -5.1
+        }
+      ],
+      "recentTransactions": [
+        {
+          "id": "txn_091",
+          "date": "2025-01-14T10:32:00Z",
+          "description": "Salary Payment",
+          "type": "deposit",
+          "amount": 3200.00,
+          "currency": "GBP",
+          "status": "completed",
+          "accountId": "acc_001"
+        },
+        {
+          "id": "txn_092",
+          "date": "2025-01-13T14:20:00Z",
+          "description": "Tesco Superstore",
+          "type": "withdrawal",
+          "amount": -87.42,
+          "currency": "GBP",
+          "status": "completed",
+          "accountId": "acc_001"
+        },
+        {
+          "id": "txn_093",
+          "date": "2025-01-12T09:00:00Z",
+          "description": "Transfer to Savings",
+          "type": "transfer",
+          "amount": -500.00,
+          "currency": "GBP",
+          "status": "completed",
+          "accountId": "acc_001"
+        },
+        {
+          "id": "txn_094",
+          "date": "2025-01-11T18:45:00Z",
+          "description": "Netflix",
+          "type": "withdrawal",
+          "amount": -17.99,
+          "currency": "GBP",
+          "status": "completed",
+          "accountId": "acc_001"
+        },
+        {
+          "id": "txn_095",
+          "date": "2025-01-10T12:15:00Z",
+          "description": "HMRC Tax Refund",
+          "type": "deposit",
+          "amount": 312.40,
+          "currency": "GBP",
+          "status": "completed",
+          "accountId": "acc_002"
+        }
+      ],
+      "quickActions": [
+        { "id": "action_transfer", "label": "Transfer Money", "icon": "arrow-right-left" },
+        { "id": "action_pay", "label": "Pay a Bill", "icon": "file-text" },
+        { "id": "action_statement", "label": "Download Statement", "icon": "download" },
+        { "id": "action_card", "label": "Manage Card", "icon": "credit-card" }
+      ]
+    }
+  }
+}
